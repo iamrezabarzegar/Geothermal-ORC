@@ -1,0 +1,9 @@
+# REFPROP files are licensed separately and must not be committed
+refpropm.m
+rp_proto.m
+rp_proto64.m
+REFPRP64*.DLL
+REFPRP64*.dll
+*.asv
+.DS_Store
+Thumbs.db
